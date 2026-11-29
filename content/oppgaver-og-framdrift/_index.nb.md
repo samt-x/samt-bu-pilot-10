@@ -3,6 +3,9 @@ id: 44db6344-85ec-4116-a615-2c8de9de31e7
 title: "Oppgaver og framdrift"
 linkTitle: "Oppgaver og framdrift"
 weight: 15
+lastmod: 2026-11-29T20:19:21+01:00
+last_editor: Erik Hagen
+
 ---
 
 Oppgavene i pilot 10 ligger som issues i [samt-bu-pilot-10](https://github.com/samt-x/samt-bu-pilot-10/issues) og på brettet [SAMT-BU Pilot 10 – Dataområde](https://github.com/orgs/samt-x/projects/22) (Project 22). Denne siden viser hvor arbeidet står.
