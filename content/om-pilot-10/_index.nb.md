@@ -6,8 +6,6 @@ lastmod: 2026-12-01T21:33:58+01:00
 last_editor: Erik Hagen
 
 ---
-*Siden bygger på planutkastet «Gjennomføring av Pilot nr. 10 – Etablere MVP på data space», versjon 0.5 (27.11.2026). Mye er ikke avklart ennå, blant annet arbeidspakker, milepæler og varighet.*
-
 ## Bakgrunn
 
 Piloten skal prøve ut en minimumsløsning (MVP) av data space-konseptet, her kalt *dataområde*, og lære hvordan konseptet fungerer under norske forhold i forvaltningen og i sektorene. Det er viktig å prøve ut et dataområde i liten og kontrollert skala før man bygger tung eller omfattende infrastruktur.
@@ -18,19 +16,19 @@ Se også [Simpl](/innsikt/eu-relatert/data-spaces/loesninger/simpl/) under Innsi
 
 ## Mål
 
-Målet er å gjøre elevdata fra to kommuner tilgjengelig for en fylkeskommune uten å sende over kopier, og å kunne trekke tilbake tilgang og data der det er mulig.
-
-Elevopplysningene forvaltes og lagres fortsatt hos kommunene, mens fylkeskommunen får tilgang til de opplysningene den trenger. Tilgangen reguleres av en digital, maskinlesbar avtale som sier hvem som får tilgang til hvilke opplysninger, til hvilket formål og på hvilke vilkår. Det er regler som systemene kan forstå og håndheve, ikke en tradisjonell signert avtale eller et PDF-dokument. Tilgangen skal kunne endres eller trekkes tilbake ved behov.
+Målet er å få praktisk erfaring med oppsett av et dataområde, både med tanke på tekniske løsninger og annet.\
+\
+Det er ikke foreløpig avklart hvilke use cases som tas inn i scope, men det er foreslått å starte med å gjøre elevdata fra to kommuner tilgjengelig for en fylkeskommune uten å sende over kopier, og å kunne trekke tilbake tilgang og data der det er mulig. Elevopplysningene forvaltes og lagres da fortsatt hos kommunene, mens fylkeskommunen får tilgang til de opplysningene den trenger. Tilgangen reguleres av en digital, maskinlesbar avtale som sier hvem som får tilgang til hvilke opplysninger, til hvilket formål og på hvilke vilkår. Det er regler som systemene kan forstå og håndheve, ikke bare en tradisjonell signert avtale eller et PDF-dokument. Tilgangen skal kunne endres eller trekkes tilbake ved behov.
 
 Piloten skal vise at de fem grunnpilarene som skiller et dataområde fra en vanlig integrasjon, fungerer i praksis under norske forhold:
 
 | Pilar | Hva det betyr i piloten |
-|---|---|
-| 1. Datasuverenitet | Kommunene beholder eierskap og kontroll over elevdata lokalt (federated custody). De mister ikke kontrollen gjennom kopier som ikke kan styres etter at de er sendt. |
-| 2. Desentralisert samhandling | Fylkeskommunen bruker data fra to kommunale kilder gjennom standardiserte grensesnitt, uten å bygge punkt-til-punkt-integrasjoner. |
-| 3. Kontrollert datautveksling | Tilgangen styres av en maskinlesbar bruksavtale som setter rammer for hvordan dataene kan brukes (usage control). |
-| 4. Tilbaketrekking av tilgang og innsyn | Kommunene kan når som helst stenge tilgangen og innsynet, med umiddelbar virkning. |
-| 5. Felles regler og tillit | Partene samhandler innenfor avtalte rammer, med en enkel regelbok (rulebook), verifiserte identiteter og sporbar logging. |
+| --- | --- |
+| 1\. Datasuverenitet | Kommunene beholder eierskap og kontroll over elevdata lokalt (federated custody). De mister ikke kontrollen gjennom kopier som ikke kan styres etter at de er sendt. |
+| 2\. Desentralisert samhandling | Fylkeskommunen bruker data fra to kommunale kilder gjennom standardiserte grensesnitt, uten å bygge punkt-til-punkt-integrasjoner. |
+| 3\. Kontrollert datautveksling | Tilgangen styres av en maskinlesbar bruksavtale som setter rammer for hvordan dataene kan brukes (usage control). |
+| 4\. Tilbaketrekking av tilgang og innsyn | Kommunene kan når som helst stenge tilgangen og innsynet, med umiddelbar virkning. |
+| 5\. Felles regler og tillit | Partene samhandler innenfor avtalte rammer, med en enkel regelbok (rulebook), verifiserte identiteter og sporbar logging. |
 
 Gjennomføringen skal også gi grunnlag for å oppdatere prosjektets dreiebok for denne typen piloter.
 
@@ -42,14 +40,16 @@ Arkitekturskissen for MVP-en, «dataområde Oppvekst», har tre aktører:
 - **Fylkeskommunen** er databruker, med kontrollert innsyn og uten å lagre kopier lokalt.
 - **Fellestjenester** forvaltes sammen av deltakerne: identitet og tilgang, å finne data, tillit og verifisering, felles begreper, logging og felles spilleregler.
 
-Det er ikke bestemt hvordan datatilgangen skal realiseres. For å holde terskelen lav og egenutviklingen liten vurderes [Simpl-Open](/innsikt/eu-relatert/data-spaces/loesninger/simpl/simpl-open/), EU-kommisjonens åpne plattform for dataområder. Den vurderes sammen med eller i stedet for nasjonale fellesløsninger som Maskinporten, data.norge.no, Begrepskatalogen og X-Road. Piloten bruker et avgrenset datasett om kompetanse og ferdigheter (skills) i en kontrollert sandkasse.
+Det er ikke bestemt hvordan tekniske løsning skal realiseres. For å holde terskelen lav og egenutviklingen liten vurderes foreløpig X-Road og [Simpl-Open](/innsikt/eu-relatert/data-spaces/loesninger/simpl/simpl-open/), eventuelt i kombinasjon. Integrasjon med norske fellesløsninger som Maskinporten,  [data.norge.no](http://data.norge.no) mv. kan vurderes - hva som er hensiktsmessig for å komme raskt i gang. 
+
+Piloten bruker et avgrenset datasett om kompetanse og ferdigheter (skills) i en kontrollert sandkasse.
 
 ## Evner som skal prøves ut
 
 Piloten skal etablere og prøve ut ti evner (kapabiliteter), i tråd med beskrivelsen fra IDSA:
 
-| # | Evne | Hva den gir | Simpl-komponent | Nasjonal løsning eller alternativ |
-|---|---|---|---|---|
+| \# | Evne | Hva den gir | Simpl-komponent | Nasjonal løsning eller alternativ |
+| --- | --- | --- | --- | --- |
 | 1 | Felles styring og regelverk (governance) | Felles regler for deltakelse, ansvar, datadeling og bruk for alle aktørene | Simpl Governance | Regelbok utarbeides for MVP-en, basert på malen fra Sitra/1001 Lakes og byggeklossene fra DSSC |
 | 2 | Påkobling av nye deltakere (onboarding) | En ny kommune kan kobles til uten en ny bilateral integrasjon | Simpl Onboarding | Manuell godkjenning mellom partene, X-Road onboarding |
 | 3 | Identitet og tillit | Deltakerne kan identifisere og verifisere hverandre og relevante roller | Simpl Identity & Access Management | Maskinporten og virksomhetssertifikater, X-Road |
