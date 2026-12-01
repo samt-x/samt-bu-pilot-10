@@ -40,7 +40,7 @@ Arkitekturskissen for MVP-en, «dataområde Oppvekst», har tre aktører:
 - **Fylkeskommunen** er databruker, med kontrollert innsyn og uten å lagre kopier lokalt.
 - **Fellestjenester** forvaltes sammen av deltakerne: identitet og tilgang, å finne data, tillit og verifisering, felles begreper, logging og felles spilleregler.
 
-Det er ikke bestemt hvordan tekniske løsning skal realiseres. For å holde terskelen lav og egenutviklingen liten vurderes foreløpig X-Road og [Simpl-Open](/innsikt/eu-relatert/data-spaces/loesninger/simpl/simpl-open/), eventuelt i kombinasjon. Integrasjon med norske fellesløsninger som Maskinporten,  [data.norge.no](http://data.norge.no) mv. kan vurderes - hva som er hensiktsmessig for å komme raskt i gang. 
+Det er ikke bestemt hvordan tekniske løsninger skal realiseres. For å holde terskelen lav og egenutviklingen liten vurderes foreløpig X-Road og [Simpl-Open](/innsikt/eu-relatert/data-spaces/loesninger/simpl/simpl-open/), eventuelt i kombinasjon. Integrasjon med norske fellesløsninger som Maskinporten, [data.norge.no](http://data.norge.no) mv. kan vurderes - hva som er hensiktsmessig for å komme raskt i gang. 
 
 Piloten bruker et avgrenset datasett om kompetanse og ferdigheter (skills) i en kontrollert sandkasse.
 
@@ -78,7 +78,17 @@ Dette er utenfor piloten:
 
 ## Deltakere
 
-Piloten ledes av KS. Prosjekteier er Digdir. Deltakerne kommer fra KS, KS Digital, Novari og Digdir, med roller innen arkitektur, fylkeskommunalt perspektiv som databruker og Simpl-Open i sandkasse. Fag- og datakontakter i de to kommunene er ikke avklart.
+| Navn | Rolle | Virksomhet |
+| --- | --- | --- |
+| Andreas A. Grønbekk | Pilotleder og virksomhetsarkitekt: leder MVP-arbeidet, koordinerer partene og har helhetsansvar for arkitektur, regelbok og avgrensning | KS |
+| Torbjørn Moen | Prosjektleder SAMT-BU: kobling til hovedprosjektet, rammer og felles demoer | KS Digital |
+| Hans Morten Smines | Teknisk arkitekt | KS Digital |
+| Rune Smistad |  | KS Digital |
+| Anders Alstad | Fylkeskommunal kontekst, databrukerperspektiv og vurdering av løsningsflyt | Novari |
+| Martin Zeiffert | Fag- og datakontakt for fylkeskommunen: databrukerbehov, innsyn og kontrollert tilgang uten lokal kopilagring | Novari |
+| Erik Hagen | Kunnskap og teknisk støtte for Simpl-Open-komponenter i sandkasse | Digdir |
+
+Prosjekteier er Digdir. Fag- og datakontakter i de to kommunene, med kunnskap om elevdata og syntetiske testdata, er ikke avklart.
 
 ## Ikke avklart ennå
 

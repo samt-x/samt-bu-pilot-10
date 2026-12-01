@@ -7,4 +7,4 @@ lastmod: 2026-12-01T23:06:10+01:00
 last_editor: Erik Hagen
 
 ---
-Pilot 10 skal eksperimentere med en minimumsløsning (MVP) for et dataområde (data space), i første omgang i sanddkassemiljø, med syntetiske data.
+Pilot 10 skal eksperimentere med en minimumsløsning (MVP) for et dataområde (data space), i første omgang i sandkassemiljø, med syntetiske data.

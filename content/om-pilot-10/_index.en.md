@@ -40,7 +40,7 @@ The architecture sketch for the MVP, "data space Oppvekst" (childhood and educat
 - **The county authority** is the data consumer, with controlled insight and no local copies.
 - **Shared services** are managed jointly by the participants: identity and access, finding data, trust and verification, common concepts, logging and common rules.
 
-How the technical solution will be implemented has not been decided. To keep the threshold low and in-house development small, X-Road and [Simpl-Open](/en/innsikt/eu-relatert/data-spaces/loesninger/simpl/simpl-open/) are currently being considered, possibly in combination. Integration with Norwegian common solutions such as Maskinporten, [data.norge.no](http://data.norge.no) and others may be considered, depending on what is most useful for getting started quickly.
+How the technical solutions will be implemented has not been decided. To keep the threshold low and in-house development small, X-Road and [Simpl-Open](/en/innsikt/eu-relatert/data-spaces/loesninger/simpl/simpl-open/) are currently being considered, possibly in combination. Integration with Norwegian common solutions such as Maskinporten, [data.norge.no](http://data.norge.no) and others may be considered, depending on what is most useful for getting started quickly.
 
 The pilot uses a limited dataset on competences and skills in a controlled sandbox.
 
@@ -78,7 +78,17 @@ Outside the pilot:
 
 ## Participants
 
-The pilot is led by KS. The project owner is Digdir. Participants come from KS, KS Digital, Novari and Digdir, with roles in architecture, the county authority's perspective as data consumer, and Simpl-Open in a sandbox. Subject-matter and data contacts in the two municipalities have not been settled.
+| Name | Role | Organisation |
+| --- | --- | --- |
+| Andreas A. Grønbekk | Pilot lead and enterprise architect: leads the MVP work, coordinates the parties and has overall responsibility for architecture, rulebook and scope | KS |
+| Torbjørn Moen | SAMT-BU project manager: link to the main project, framework and joint demos | KS Digital |
+| Hans Morten Smines | Technical architect | KS Digital |
+| Rune Smistad |  | KS Digital |
+| Anders Alstad | County authority context, data consumer perspective and assessment of the solution flow | Novari |
+| Martin Zeiffert | Subject-matter and data contact for the county authority: data consumer needs, insight and controlled access without local copies | Novari |
+| Erik Hagen | Knowledge and technical support for Simpl-Open components in a sandbox | Digdir |
+
+The project owner is Digdir. Subject-matter and data contacts in the two municipalities, with knowledge of pupil data and synthetic test data, have not been settled.
 
 ## Not yet settled
 
