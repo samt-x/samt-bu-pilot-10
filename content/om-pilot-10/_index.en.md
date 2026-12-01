@@ -6,8 +6,6 @@ lastmod: 2026-12-01T21:33:58+01:00
 last_editor: Erik Hagen
 
 ---
-*This page is based on the draft plan "Implementation of Pilot no. 10 – Establishing an MVP of a data space", version 0.5 (27 November 2026). Much is not yet settled, including work packages, milestones and duration.*
-
 ## Background
 
 The pilot will try out a minimum viable product (MVP) of the data space concept, here called a *dataområde* in Norwegian, and learn how the concept works under Norwegian conditions in public administration and across sectors. It is important to try out a data space on a small, controlled scale before building heavy or extensive infrastructure.
@@ -18,9 +16,9 @@ See also [Simpl](/en/innsikt/eu-relatert/data-spaces/loesninger/simpl/) under In
 
 ## Objectives
 
-The objective is to make pupil data from two municipalities available to a county authority without sending copies, and to be able to withdraw access and data where possible.
+The objective is to gain practical experience with setting up a data space, both in terms of technical solutions and other aspects.
 
-The pupil data is still managed and stored by the municipalities, while the county authority gets access to the data it needs. Access is regulated by a digital, machine-readable agreement stating who gets access to which data, for what purpose and on what terms. These are rules that the systems can understand and enforce, not a traditional signed agreement or a PDF document. It must be possible to change or withdraw access when needed.
+It has not yet been decided which use cases will be in scope, but it has been proposed to start by making pupil data from two municipalities available to a county authority without sending copies, and to be able to withdraw access and data where possible. The pupil data is then still managed and stored by the municipalities, while the county authority gets access to the data it needs. Access is regulated by a digital, machine-readable agreement stating who gets access to which data, for what purpose and on what terms. These are rules that the systems can understand and enforce, not just a traditional signed agreement or a PDF document. It must be possible to change or withdraw access when needed.
 
 The pilot will show that the five basic pillars that distinguish a data space from an ordinary integration work in practice under Norwegian conditions:
 
@@ -42,7 +40,9 @@ The architecture sketch for the MVP, "data space Oppvekst" (childhood and educat
 - **The county authority** is the data consumer, with controlled insight and no local copies.
 - **Shared services** are managed jointly by the participants: identity and access, finding data, trust and verification, common concepts, logging and common rules.
 
-How data access will be implemented has not been decided. To keep the threshold low and in-house development small, the pilot is considering [Simpl-Open](/en/innsikt/eu-relatert/data-spaces/loesninger/simpl/simpl-open/), the European Commission's open platform for data spaces. It is being considered together with, or instead of, national common solutions such as Maskinporten, data.norge.no, the Norwegian concept catalogue (Begrepskatalogen) and X-Road. The pilot uses a limited dataset on competences and skills in a controlled sandbox.
+How the technical solution will be implemented has not been decided. To keep the threshold low and in-house development small, X-Road and [Simpl-Open](/en/innsikt/eu-relatert/data-spaces/loesninger/simpl/simpl-open/) are currently being considered, possibly in combination. Integration with Norwegian common solutions such as Maskinporten, [data.norge.no](http://data.norge.no) and others may be considered, depending on what is most useful for getting started quickly.
+
+The pilot uses a limited dataset on competences and skills in a controlled sandbox.
 
 ## Capabilities to be tested
 
