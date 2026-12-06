@@ -82,8 +82,7 @@ Outside the pilot:
 | --- | --- | --- |
 | Andreas A. Grønbekk | Pilot lead and enterprise architect: leads the MVP work, coordinates the parties and has overall responsibility for architecture, rulebook and scope | KS |
 | Torbjørn Moen | SAMT-BU project manager: link to the main project, framework and joint demos | KS Digital |
-| Hans Morten Smines | Technical architect | KS Digital |
-| Rune Smistad |  | KS Digital |
+| Rune Smistad | Technical architect | KS Digital |
 | Anders Alstad | County authority context, data consumer perspective and assessment of the solution flow | Novari |
 | Martin Zeiffert | Subject-matter and data contact for the county authority: data consumer needs, insight and controlled access without local copies | Novari |
 | Erik Hagen | Knowledge and technical support for Simpl-Open components in a sandbox | Digdir |
