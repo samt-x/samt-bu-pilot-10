@@ -48,7 +48,7 @@ Piloten bruker et avgrenset datasett om kompetanse og ferdigheter (skills) i en 
 
 Piloten skal etablere og prøve ut ti evner (kapabiliteter), i tråd med beskrivelsen fra IDSA:
 
-| \# | Evne | Hva den gir | Simpl-komponent | Nasjonal løsning eller alternativ |
+| \# | Evne | Hva den gir | Simpl-komponent | X-road komponent/[hardBreak]Nasjonal løsning |
 | --- | --- | --- | --- | --- |
 | 1 | Felles styring og regelverk (governance) | Felles regler for deltakelse, ansvar, datadeling og bruk for alle aktørene | Simpl Governance | Regelbok utarbeides for MVP-en, basert på malen fra Sitra/1001 Lakes og byggeklossene fra DSSC |
 | 2 | Påkobling av nye deltakere (onboarding) | En ny kommune kan kobles til uten en ny bilateral integrasjon | Simpl Onboarding | Manuell godkjenning mellom partene, X-Road onboarding |
