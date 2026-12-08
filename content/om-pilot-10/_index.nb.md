@@ -2,7 +2,7 @@
 id: 668e1b85-b480-4849-b29c-4824952f42e6
 title: Om pilot 10
 weight: 10
-lastmod: 2026-12-03T13:41:28+01:00
+lastmod: 2026-12-08T12:15:34+01:00
 last_editor: Erik Hagen
 
 ---
